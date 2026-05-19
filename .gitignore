@@ -1,12 +1,40 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
+*.pyo
+*$py.class
+
+# Distribution / packaging
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
+pip-wheel-metadata/
 
 # Virtual environments
+.venv/
+.env/
 .venv
 
-**/.env*
+# Environment files
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Python cache and test output
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+docs/_build/
+
+data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
